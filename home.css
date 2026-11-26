@@ -10,39 +10,36 @@ body {
     padding: 0;
     font-family: "Roboto", sans-serif;
     min-height: 100vh;
-    display: flex;
-    flex-direction: column;
 }
 
 .fcontainer {
-    width: 100%;
-    max-width: 1300px;
-    margin: 0 auto;
+    width: 92%;
+    max-width: 1150px;
     min-height: 100vh;
+    margin: 0 auto;
     display: flex;
     flex-direction: column;
-    padding: 10px;
-    box-sizing: border-box;
+    justify-content: space-between;
+    padding: 10px 0;
 }
 
+/* NAVBAR */
 .navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
     background-color: white;
-    min-height: 65px;
-    padding: 10px 25px;
-    margin-bottom: 20px;
+    height: 60px;
+    padding: 0 25px;
     border-radius: 10px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    margin-bottom: 10px;
 }
 
 .judulbar {
     display: flex;
     align-items: center;
     font-weight: 900;
-    font-size: 25px;
-    user-select: none;
+    font-size: 22px;
 }
 
 .pertama { color: rgb(0, 85, 255); }
@@ -58,12 +55,12 @@ body {
 .baritem > li > a {
     color: rgb(0, 85, 255);
     text-decoration: none;
-    font-size: 18px;
+    font-size: 16px;
     font-weight: 700;
-    padding: 8px 18px;
+    padding: 8px 16px;
     border-radius: 8px;
     display: inline-block;
-    transition: ease-in-out 0.25s;
+    transition: ease-in-out 0.2s;
 }
 
 .baritem > li > a:hover {
@@ -71,13 +68,14 @@ body {
     background-color: rgb(0, 85, 255);
 }
 
+/* INTI / KONTEN UTAMA */
 .inti {
     flex: 1;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px 30px;
-    gap: 40px;
+    padding: 20px 10px;
+    gap: 30px;
 }
 
 .kiri {
@@ -85,60 +83,54 @@ body {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 15px;
 }
 
 header {
-    font-size: clamp(26px, 3.2vw, 46px);
+    font-size: 30px;
     color: white;
     font-weight: 700;
-    line-height: 1.2;
+    margin-bottom: 10px;
 }
 
 h2 {
-    font-size: clamp(34px, 4.5vw, 60px);
+    font-size: 42px;
     background-color: white;
-    padding: 20px 35px;
     color: rgb(0, 85, 255);
+    padding: 15px 30px;
     border-radius: 10px;
-    line-height: 1.1;
-    width: fit-content;
-    max-width: 100%;
-    transition: ease-in-out 0.3s;
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+    margin-bottom: 10px;
+    display: inline-block;
+    transition: ease-in-out 0.2s;
 }
 
 h2:hover {
     background-color: rgb(0, 85, 255);
     color: white;
-    outline: 3px solid white;
 }
 
 .kiri footer {
-    font-size: clamp(24px, 3.2vw, 44px);
+    font-size: 30px;
     color: white;
     font-weight: 700;
-    line-height: 1.2;
 }
 
 .tombol {
+    margin-top: 25px;
     display: flex;
-    gap: 15px;
-    margin-top: 15px;
-    flex-wrap: wrap;
+    gap: 12px;
 }
 
 .tombol > a {
     background-color: white;
-    padding: 12px 30px;
+    padding: 10px 26px;
     text-decoration: none;
-    border-radius: 10px;
+    border-radius: 8px;
     color: rgb(0, 85, 255);
     font-weight: 700;
-    font-size: clamp(18px, 2vw, 24px);
-    transition: ease-in-out 0.3s;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-} 
+    font-size: 18px;
+    transition: ease-in-out 0.2s;
+    display: inline-block;
+}
 
 .tombol > a:hover {
     color: white;
@@ -146,106 +138,66 @@ h2:hover {
 }
 
 .kanan {
-    flex: 1;
+    flex-shrink: 0;
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
 .kanan > img {
-    width: 100%;
-    max-width: 580px;
-    height: auto;
-    aspect-ratio: 1080 / 797;
+    width: 480px;
+    height: 350px;
     object-fit: cover;
-    border-radius: 12px;
+    border-radius: 10px;
     border: 8px solid white;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
     transition: transform 0.3s ease;
 }
 
 .kanan > img:hover {
-    transform: scale(1.04);
+    transform: scale(1.03);
 }
 
+/* FOOTER */
 .footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
     background-color: white;
-    margin-top: 20px;
-    padding: 15px 30px;
+    height: 50px;
+    padding: 0 25px;
     border-radius: 10px;
     color: rgb(0, 85, 255);
-    font-size: 16px;
+    font-size: 14px;
     font-weight: 700;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-    flex-wrap: wrap;
-    gap: 10px;
+    margin-top: 10px;
 }
 
 .footer p {
     margin: 0;
 }
 
-/* Responsiveness saat layar mengecil (tablet / laptop kecil / mobile) */
-@media (max-width: 868px) {
-    .navbar {
-        flex-direction: column;
-        gap: 15px;
-        text-align: center;
-        padding: 15px;
-    }
-
-    .baritem {
-        flex-wrap: wrap;
-        justify-content: center;
+/* Responsif jika layar kecil / resize window */
+@media (max-width: 900px) {
+    .fcontainer {
+        height: auto;
+        min-height: 100vh;
     }
 
     .inti {
         flex-direction: column-reverse;
-        padding: 20px 10px;
-        gap: 30px;
         text-align: center;
+        gap: 20px;
     }
 
     .kiri {
         align-items: center;
     }
 
-    .tombol {
-        justify-content: center;
-    }
-
     .kanan > img {
-        max-width: 440px;
-    }
-
-    .footer {
-        flex-direction: column;
-        text-align: center;
-        gap: 8px;
-    }
-}
-
-@media (max-width: 480px) {
-    .navbar {
-        margin: 5px;
-        padding: 10px;
-    }
-
-    .baritem > li > a {
-        font-size: 15px;
-        padding: 6px 12px;
-    }
-
-    .kanan > img {
-        max-width: 100%;
-        border-width: 5px;
-    }
-
-    .tombol > a {
-        padding: 10px 20px;
-        font-size: 16px;
+        width: 100%;
+        max-width: 420px;
+        height: auto;
+        aspect-ratio: 4/3;
     }
 }
